@@ -1,0 +1,211 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Contact</title>
+    <link rel="stylesheet" href="contact.css" />
+    <link
+      href="https://fonts.googleapis.com/css?family=Crete Round|Roboto|Poppins|Inter"
+      rel="stylesheet"
+    />
+  </head>
+  <body>
+    <section class="bg-home">
+      <div
+        style="
+          display: flex;
+          align-items: center;
+          justify-content: space-between;
+          padding: 10px 30px;
+        "
+      >
+        <div class="logo-name">
+          <div>
+            <img src="Project_90_A643C4C.png" alt="Logo" class="Logo" />
+          </div>
+          <div style="color: rgb(255, 255, 255)">Kaze</div>
+        </div>
+        <div class="nav">
+          <a
+            href="index.html"
+            target="_self"
+            rel="noopener noreferrer"
+            class="about"
+            >Home</a
+          >
+          <a
+            href="About.html"
+            target="_self"
+            rel="noopener noreferrer"
+            class="about"
+            >About</a
+          >
+          <a
+            href="service.html"
+            target="_self"
+            rel="noopener noreferrer"
+            class="about"
+            >Services</a
+          >
+          <a
+            href="Contact.html"
+            target="_self"
+            rel="noopener noreferrer"
+            class="about"
+            style="
+              color: white;
+              border-bottom: 2px solid rgb(0, 38, 63);
+              border-radius: 8px;
+            "
+            >Contact</a
+          >
+        </div>
+      </div>
+    </section>
+    <div>
+      <img
+        src="KAZE Contact Us_ Wind and Blossoms.png"
+        alt="idk"
+        class="image"
+      />
+    </div>
+    <form>
+      <div style="padding-top: 50px">
+        <div style="justify-items: center">
+          <h2>Client information</h2>
+          <div class="ci">
+            <div>
+              <h3>Full name</h3>
+              <input
+                type="text"
+                name="Fullname"
+                id="fullname"
+                placeholder="Enter your full name"
+                class="inp"
+                required
+              />
+            </div>
+            <div>
+              <h3>Email address</h3>
+              <input
+                type="email"
+                name="Email"
+                id="email"
+                placeholder="Enter your email address"
+                class="inp"
+                required
+              />
+            </div>
+          </div>
+        </div>
+        <div style="justify-items: center">
+          <h2>Project Information</h2>
+          <div>
+            <select name="" id="" class="budget">
+              <option value="" disabled selected>Budget</option>
+              
+             
+              <option value="BASIC">BASIC</option>
+              
+           
+              <option value="PREMIUM">  PREMIUM</option>
+            
+          
+              <option value="PRISTINE"> PRISTINE</option>
+             
+            </select>
+          </div>
+          <div class="info">
+            <h3 style="margin: 0">Service required</h3>
+            <div>
+              <input type="radio" name="service" id="video" required />
+              <label for="video">Video Editing </label>
+            </div>
+            <div>
+              <input type="radio" name="service" id="gfx" required />
+              <label for="gfx">Graphics Design</label>
+            </div>
+            <div>
+              <input type="radio" name="service" id="both" required />
+              <label for="both">Both </label>
+            </div>
+          </div>
+          <div>
+            <h3>Project description</h3>
+            <textarea
+              name="txa"
+              id="txa"
+              rows="6"
+              cols="40"
+              required
+            ></textarea>
+          </div>
+          <div style="padding-right: 12%">
+            <h3>Preferred Deadline</h3>
+            <input type="date" name="pred" id="pred" required />
+          </div>
+        </div>
+        <div style="justify-items: center">
+          <h2>Extra details</h2>
+          <div>
+            <h3>Addition Services</h3>
+            <input type="checkbox" name="mg" id="mg" />
+
+            <label for="mb"> Motion Graphics</label>
+            <input type="checkbox" name="sbt" id="sbt" />
+            <label for="sbt">Subtitles</label>
+            <input type="checkbox" name="sd" id="sd" />
+            <label for="sd">Sound Design</label>
+          </div>
+        </div>
+        <button
+          type="submit"
+          style="margin-left: 48%; margin-top: 20px; margin-bottom: 10px"
+        >
+          Sumbit
+        </button>
+      </div>
+    </form>
+    <footer>
+      <div class="foot">
+        <span style="color: #3b232a">Kaze</span>
+        <span style="color: #3b232a">Your vision has no limits</span>
+      </div>
+      <div class="Footer">
+        <div class="foot-content">
+          <h3 style="color: #3b232a">Explore</h3>
+          <a
+            href="index.html"
+            target="_self"
+            rel="noopener noreferrer"
+            style="text-decoration: none; color: #3b232a"
+            >Home</a
+          >
+          <a
+            href="About.html"
+            target="_self"
+            rel="noopener noreferrer"
+            style="text-decoration: none; color: #3b232a"
+            >About</a
+          >
+          <a
+            href="service.html"
+            target="_self"
+            rel="noopener noreferrer"
+            style="text-decoration: none; color: #3b232a"
+            >Services</a
+          >
+        </div>
+        <div>
+          <h3 style="color: #3b232a">Get in touch</h3>
+          <a
+            href="mailto:eyitayoayodeji767@gmail.com"
+            style="text-decoration: none; color: #3b232a"
+            >Email
+          </a>
+        </div>
+      </div>
+    </footer>
+  </body>
+</html>
